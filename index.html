@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yazid Brahmi - Portfolio SISR </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <script defer src="js/animations.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html#top" class="logo">Yazid Brahmi</a>
+            <div class="nav-links">
+                <a href="index.html#top">Accueil</a>
+                <a href="index.html#competences">Compétences</a>
+                <a href="index.html#attestations">Attestations</a>
+                <a href="index.html#experiences">Expériences</a>
+                <a href="index.html#formations">Formations</a>
+                <a href="index.html#projets">Projets et TP</a>
+                <a href="index.html#veille">Veille</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="header">
+        <div class="header-content">
+            <h1>Yazid Brahmi</h1>
+            <p>Étudiant à la recherche d'un stage en informatique</p>
+            <p style="font-size: 1.1rem; margin-top: 10px;">Spécialité Réseaux, Systèmes et Cybersécurité</p>
+            <div class="header-buttons">
+                <a href="documents/schéma réseau Yazid.pdf" class="btn">🏗️ Architecture</a>
+                <a href="documents/CV Yazid.pdf" class="btn btn-outline">📄 CV</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>À Propos de Moi</h2>
+            </div>
+            <div class="about-content">
+                <p>
+                    Passionné d’informatique depuis de nombreuses années, j’ai commencé par explorer ce domaine comme un simple loisir, avant de réaliser qu’il pouvait devenir le cœur de mon projet professionnel. Cette passion m’a conduit à approfondir mes connaissances et à chercher constamment à comprendre le fonctionnement des technologies qui nous entourent. Curieux de nature, j’aime aborder des sujets variés, qu’ils relèvent des systèmes, des réseaux, du développement ou de la sécurité. Pour moi, chaque apprentissage est l’occasion d’élargir ma vision et de relier des notions entre elles. J’apprécie particulièrement le fait de relever des défis que je m’impose, car ils me poussent à dépasser mes limites et à trouver des solutions concrètes. Mon objectif est simple : faire de cette curiosité et de cette soif d’apprendre un véritable moteur pour évoluer dans le monde professionnel, tout en continuant à nourrir ma passion personnelle pour l’informatique.
+            </div>
+        </div>
+    </section>
+
+    <section id="competences" class="section" style="background-color: rgba(10, 14, 39, 0.5);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Mes Compétences</h2>
+            </div>
+            <div class="competences-grid grid">
+                <div class="card">
+                    <h3><i class="fas fa-network-wired"></i> Réseaux et systèmes</h3>
+                    <ul>
+                        <li>Déploiements de services : Apache, GLPI, WordPress</li>
+                        <li>Configuration et gestion de réseau : VLAN, NAT, DHCP, DNS, TCP/IP</li>
+                        <li>Analyse du trafic réseau : wireshark</li>
+                        <li>Supervision : Centreon, Librenms, Snort</li>
+                        <li>Linux : Installation de Debian, Ubuntu, Bash</li>
+                        <li>Windows : Installation de Windows, Windows Server, Active Directory</li>
+                        <li>Adressage IP sur un réseau</li>
+                        <li>Configuration routeur et commutateur : Cisco, table de routage</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3><i class="fas fa-shield-alt"></i> Cybersécurité</h3>
+                    <ul>
+                        <li>Sécurisation via pare-feu avec Pfsense, SSH, FTP</li>
+                        <li>Surveillance et analyse des logs</li>
+                        <li>Scan de vulnérabilités : lynis</li>
+                        <li>Notions de conformité : RGPD, sécurité des données</li>
+                        <li>Tests d'intrusion (pentest) : John The Ripper</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3><i class="fas fa-server"></i> Infrastructure et Virtualisation</h3>
+                    <ul>
+                        <li>Déploiement et gestion de machines virtuelles : Proxmox, VirtualBox</li>
+                        <li>Configuration d'environnements virtualisés</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3><i class="fas fa-code"></i> Développement et Programmation</h3>
+                    <ul>
+                        <li>Création de sites web avec HTML, CSS, JavaScript, PHP</li>
+                        <li>Automatisation et scripting avec Python, PowerShell</li>
+                        <li>Gestion de bases de données MySQL via MySQL et MariaDB</li>
+                        <li>Utilisation de GitHub</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3><i class="fas fa-tasks"></i> Gestion de Projet</h3>
+                    <ul>
+                        <li>Planification et suivi des tâches avec Kanban</li>
+                        <li>Utilisation de Diagramme de Gantt</li>
+                        <li>Organisation agile pour une gestion efficace des projets</li>
+                        <li>Outils collaboratifs</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3><i class="fas fa-users-cog"></i> Compétences Transversales</h3>
+                    <ul>
+                        <li>Administration des utilisateurs et permissions sous Linux et Windows</li>
+                        <li>Veille Technologique en cybersécurité</li>
+                        <li>Maîtrise des outils Google Drive et Microsoft Office</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="attestations" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Certifications</h2>
+            </div>
+            <div class="grid">
+                <div class="attestation-card">
+                    <i class="fas fa-network-wired fa-3x"></i>
+                    <h3>Attestation Cisco</h3>
+                    <p>Administration de réseaux et technologies Cisco</p>
+                    <div class="attestation-links">
+                        <a href="documents/NetworkingBasics.pdf" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Voir le badge
+                        </a>
+                    </div>
+                </div>
+
+                <div class="attestation-card">
+                    <i class="fas fa-shield-alt fa-3x"></i>
+                    <h3>SecnumAcadémie</h3>
+                    <p>Attestation MOOC</p>
+                    <div class="attestation-links">
+                        <a href="documents/Attestation secnumAcadémie.pdf" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Voir le badge
+                        </a>
+                    </div>
+                </div>
+
+                <div class="attestation-card">
+                    <i class="fas fa-shield-alt fa-3x"></i>
+                    <h3>Introduction to Cybersecurity</h3>
+                    <p>Cybersécurité</p>
+                    <div class="attestation-links">
+                        <a href="documents/Introduction to Cybersecurity.pdf" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Voir le badge
+                        </a>
+                    </div>
+                </div>
+
+                <div class="attestation-card">
+                    <i class="fab fa-linux fa-3x"></i>
+                    <h3>Linux Unhatched</h3>
+                    <p>Fondamentaux de Linux</p>
+                    <div class="attestation-links">
+                        <a href="documents/Linux.pdf" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Voir le badge
+                        </a>
+                    </div>
+                </div>
+
+                <div class="attestation-card">
+                    <i class="fas fa-network-wired fa-3x"></i>
+                    <h3>Introduction to Packet Tracer</h3>
+                    <p>Packet Tracer</p>
+                    <div class="attestation-links">
+                        <a href="documents/Intropackettracer.pdf" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Voir le badge
+                        </a>
+                    </div>
+                </div>
+
+                <div class="attestation-card">
+                    <i class="fab fa-python fa-3x"></i>
+                    <h3>Python Essential 1</h3>
+                    <p>Programmation Python</p>
+                    <div class="attestation-links">
+                        <a href="documents/Python.pdf" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Voir le badge
+                        </a>
+                    </div>
+                </div>
+
+                <div class="attestation-card">
+                    <i class="fas fa-users-cog fa-3x"></i>
+                    <h3>Règlement Général sur la Protection des Données</h3>
+                    <p>RGPD attestation délivrée par Oodrive</p>
+                    <div class="attestation-links">
+                        <a href="documents/RGPD.pdf" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Voir le badge
+                        </a>
+                    </div>
+                </div>
+
+                <div class="attestation-card">
+                    <i class="fas fa-certificate fa-3x"></i>
+                    <h3>Attestation PIX</h3>
+                    <p>Compétences numériques</p>
+                    <div class="attestation-links">
+                        <a href="documents/pix.pdf" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Voir le badge
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experiences" class="section" style="background-color: rgba(10, 14, 39, 0.5);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Expériences</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2025</div>
+                        <h3>Stage - SNCF</h3>
+                        <h4>Stage de 1ère année BTS SIO (Service Informatique aux Organisations)</h4>
+                        <p>Stage effectué au sein de la SNCF, au cours duquel j'ai participé à des missions de développement informatique, notamment le développement d'un chatbot interne en JavaScript basé sur l'architecture MVC, la réalisation de modifications et de correctifs sur l'application interne GIST, ainsi que le traitement de tickets incluant l'analyse des incidents, la correction, les tests et la mise en production. Cette expérience m'a permis de mettre en pratique mes connaissances et de découvrir le fonctionnement d'un grand groupe.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2025-2026</div>
+                        <h3>Stage - Oodrive</h3>
+                        <h4>Stage de 2ème année BTS SIO SISR (Solutions d'Infrastructure, Systèmes et Réseaux) ou Cybersécurité</h4>
+                        <p>Stage effectué au sein de Oodrive, au cours duquel j'ai participé à des missions orientées réseaux et cybersécurité, notamment la création et l'application de règles de pare-feu, l'installation et la configuration d'une machine Ubuntu avec réalisation de scans de vulnérabilités et déploiement d'un antivirus. J'ai également contribué à la migration d'un datacenter et suivi des formations en cybersécurité portant sur le pentest, l'analyse de logs et l'analyse d'attaques. Cette expérience m'a permis de renforcer mes compétences techniques et d'approfondir ma compréhension des enjeux de sécurité au sein d'une infrastructure critique.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projets" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Projets et TP</h2>
+            </div>
+            <div class="projects-container">
+                <div class="section-title" style="margin-top:20px;">
+                    <h3>Réalisations professionnelles</h3>
+                </div>
+                <div style="display:flex; gap:12px; flex-wrap:wrap; margin-bottom:40px; justify-content:center;">
+                    <div class="card" style="flex: 1; min-width: 300px; max-width: 500px; text-align:center;">
+                        <h4 style="margin:0 0 15px 0; font-size:1.2rem; color:var(--primary);">Réalisation professionnelle 1</h4>
+                        <a href="documents/Yazid - Epreuve E6-1 - 2025(2).pdf" class="btn" target="_blank" rel="noopener">Ouvrir / Télécharger</a>
+                    </div>
+                    <div class="card" style="flex: 1; min-width: 300px; max-width: 500px; text-align:center;">
+                        <h4 style="margin:0 0 15px 0; font-size:1.2rem; color:var(--primary);">Réalisation professionnelle 2</h4>
+                        <a href="documents/Yazid - Epreuve E6-2 - 2025(2).pdf" class="btn" target="_blank" rel="noopener">Ouvrir / Télécharger</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="project-title">Sécurisation du matériel informatique pour la mairie de Maison Alfort</h3>
+                        <p class="project-description">
+                            Projet de sécurisation de l'infrastructure informatique de la mairie de Maison Alfort. Mise en place de mesures de sécurité physique et logique pour protéger le matériel informatique et les données sensibles de la collectivité.
+                            <br><br>
+                            <a href="documents/Plan de sécurité.pdf" target="_blank" class="btn">Documentation Technique</a>
+                            <a href="documents/Cahier des charges Mairie.pdf" target="_blank" class="btn">Cahier des Charges</a>
+                            <a href="documents/Gantt_mairie.pdf" target="_blank" class="btn">Gantt Mairie</a>
+                            <a href="documents/Sprint1_mairie.pdf" target="_blank" class="btn">Sprint 1</a>
+                            <a href="documents/Sprint2_mairie.pdf" target="_blank" class="btn">Sprint 2</a>
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Sécurité informatique</span>
+                            <span class="tech-tag">Réseau</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3 class="project-title">Site Web Restaurant "Kahwa à Paris"</h3>
+                        <p class="project-description">
+                            Création d'un site web complet pour un restaurant avec système de réservation en ligne,
+                            menu interactif et géolocalisation.
+                            <br><br>
+                            <a href="documents/description technique.pdf" target="_blank" class="btn">Description Technique</a>
+                            <a href="documents/cahier de recette5.pdf" target="_blank" class="btn">Cahier de Recette</a>
+                            <a href="documents/Journal de bord.pdf" target="_blank" class="btn">Journal de Bord</a>
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Géolocalisation</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <h3 class="project-title">Jeu de Numéros au Hasard</h3>
+                        <p class="project-description">
+                            Développement d'un jeu interactif où les joueurs doivent deviner un nombre aléatoire entre 0 et 100.
+                            Le système fournit des indices pour guider le joueur vers la bonne réponse.
+                            <br><br>
+                            <a href="documents/Brahmi_cahierdescharges.pdf" target="_blank" class="btn">Cahier des Charges</a>
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3 class="project-title">Création d'un Chatbot Interne</h3>
+                        <p class="project-description">
+                            Lors de mon stage, j'ai développé un chatbot interne en HTML, CSS et JavaScript. 
+                            Son rôle était d'informer les utilisateurs sur leurs droits et de traiter certaines 
+                            demandes spécifiques. Le chatbot analysait les requêtes pour déterminer s'il pouvait 
+                            y répondre directement ou s'il devait rediriger vers un service approprié. Ce projet 
+                            m'a permis de consolider mes compétences en développement web et en automatisation de 
+                            processus internes.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Chatbot</span>
+                            <span class="tech-tag">Automatisation</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="project-title">Installation et configuration de pfSense</h3>
+                        <p class="project-description">
+                            Installation et configuration du système pfSense pour la gestion de réseau et la sécurité.
+                            Mise en place de règles de pare-feu, VPN, et autres fonctionnalités de sécurité réseau.
+                            <br><br>
+                            <a href="documents/Documentation PfSense.pdf" target="_blank" class="btn">Documentation pfSense</a>
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Réseau</span>
+                            <span class="tech-tag">Sécurité</span>
+                            <span class="tech-tag">pfSense</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="project-title">Installation de Snort IDS sur pfSense</h3>
+                        <p class="project-description">
+                            Installation et configuration de l'IDS (Intrusion Detection System) Snort sur pfSense pour la détection et l'analyse des intrusions réseau.
+                            Mise en place de règles de détection, configuration des alertes et intégration avec pfSense.
+                            <br><br>
+                            <a href="documents/snort_pfsense_yazid_brahmi.pdf" target="_blank" class="btn">Documentation Snort pfSense</a>
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Snort</span>
+                            <span class="tech-tag">IDS</span>
+                            <span class="tech-tag">pfSense</span>
+                            <span class="tech-tag">Sécurité réseau</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3 class="project-title">Installation et configuration de GLPI avec Agent GLPI</h3>
+                        <p class="project-description">
+                            Installation et configuration de GLPI (Gestion Libre de Parc Informatique) pour la gestion et le suivi du matériel informatique.
+                            Mise en place de l'Agent GLPI pour la collecte automatique des données des postes de travail.
+                            <br><br>
+                            <a href="documents/descriptions technique glpi.pdf" target="_blank" class="btn">Insatallation GLPI</a>
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">GLPI</span>
+                            <span class="tech-tag">Gestion de parc</span>
+                            <span class="tech-tag">Administration</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h3 class="project-title">Mise en place d'une stratégie de groupe (gpo) et création d'utilisateurs</h3>
+                        <p class="project-description">
+                            Mise en place d'une stratégie de groupe pour la gestion centralisée des utilisateurs et des politiques de sécurité.
+                            Configuration des GPO pour l'administration des postes de travail et des utilisateurs dans un environnement Active Directory.
+                            <br><br>
+                            <a href="documents/doc_gpo.pdf" target="_blank" class="btn">Documentation GPO</a>
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">GPO</span>
+                            <span class="tech-tag">Active Directory</span>
+                            <span class="tech-tag">Sécurité</span>
+                            <span class="tech-tag">Administration</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-icon">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <h3 class="project-title">Installation et configuration de l'hyperviseur Proxmox</h3>
+                        <p class="project-description">
+                            Installation et configuration de Proxmox VE pour la virtualisation et la gestion d'infrastructure.
+                            Mise en place de machines virtuelles, gestion des ressources et configuration de l'environnement de virtualisation.
+                            <br><br>
+                            <a href="documents/proxmox.pdf" target="_blank" class="btn">Documentation Proxmox</a>
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Proxmox</span>
+                            <span class="tech-tag">Virtualisation</span>
+                            <span class="tech-tag">Infrastructure</span>
+                            <span class="tech-tag">Administration</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="formations" class="section" style="background-color: rgba(10, 14, 39, 0.5);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Mes Formations</h2>
+            </div>
+            <div class="formations-container">
+                <div class="formation-card">
+                    <div class="formation-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="formation-date">2024-2025</div>
+                    <h3 class="formation-title">BTS Services Informatiques aux Organisations (SIO)</h3>
+                    <h4 class="formation-school">Option SISR (Solutions d'Infrastructures, Systèmes et Réseaux)</h4>
+                    <p class="formation-description">
+                        Formation approfondie en administration système et réseau, sécurité informatique, 
+                        et gestion d'infrastructure. Spécialisation dans la conception et la maintenance 
+                        des solutions d'infrastructure.
+                    </p>
+                </div>
+
+                <div class="formation-card">
+                    <div class="formation-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="formation-date">2022-2023</div>
+                    <h3 class="formation-title">Baccalauréat Technologique STMG</h3>
+                    <h4 class="formation-school">Sciences et Technologies du Management et de la Gestion</h4>
+                    <p class="formation-description">
+                        Formation générale en management, gestion et technologies numériques. 
+                        Acquisition des fondamentaux en économie, droit et management des organisations.
+                    </p>
+                </div>
+
+                <div class="formation-card" style="display:flex; align-items:center; justify-content:space-between; gap:12px;">
+                    <div>
+                        <h3 class="formation-title" style="margin:0;">Tableau de synthèse</h3>
+                        <p class="formation-description" style="margin:6px 0 0 0;">Télécharge le tableau de synthèse (Épreuve E5 - BTS SIO).</p>
+                    </div>
+                    <div>
+                        <a class="btn" href="documents/Tableau de synthese.pdf" target="_blank" rel="noopener">Télécharger</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="veille" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Veille Technologique</h2>
+                <h3>L'utilisation de l'intelligence artificielle dans les cyberattaques</h3>
+                <p style="font-size: 1.1rem; color: var(--secondary); margin-top: 20px; line-height: 1.6;">
+                    <strong>Méthodologie utilisée :</strong> J'utilise la méthode pull et push, la méthode pull permet de tirer l'information par exemple avec des mots clés et la méthode push permet le renvoie des articles contenant les mots clées inscrits, et j'ai utilisé les logiciels suivants : Feedly, Google Alerts, Twitter. Les sources principales étaient : ANSSI, ZDNet, Security, The Hackers News.
+            </div>
+            <div class="veille-card" style="display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:40px;">
+                <div>
+                    <h3 style="margin:0; font-weight:bold;">Fichier veille</h3>
+                    <p style="margin:6px 0 0 0; color:#e0e0e0;">Télécharge le fichier veille complet (Analyse technologique).</p>
+                </div>
+                <div>
+                    <a class="btn" href="documents/Veille_1.pdf" target="_blank" rel="noopener">Télécharger</a>
+                </div>
+            </div>
+
+            <div class="veille-grid" style="margin-bottom:20px;">
+
+                <h3 style="color: var(--accent); margin: 30px 0 20px 0; font-size: 1.5rem;">IA en tant qu'offensive</h3>
+
+                <article class="veille-card">
+                    <h3>1. Cyber IA : actualités du 12 nov. 2025</h3>
+                    <div class="meta">12 novembre 2025 — Source : DCOD</div>
+                    <p class="summary">L'article documente le malware PROMPTFLUX, premier exemple concret d'intelligence artificielle malveillante utilisant Gemini pour réécrire dynamiquement son propre code et échapper aux signatures antivirus traditionnelles.</p>
+                    <p><a href="https://dcod.ch/2025/11/12/cyber-ia-actualites-du-12-nov-2025" target="_blank" rel="noopener">Lire l'article</a></p>
+                </article>
+
+                <article class="veille-card">
+                    <h3>2. L'IA attire tous les regards en tant que menace majeure pour la cybersécurité en 2026</h3>
+                    <div class="meta">2 décembre 2025 — Source : BusinessWire / Experian</div>
+                    <p class="summary">Le rapport Data Breach Industry Forecast 2026 prédit l'explosion des profils synthétiques IA, agents autonomes et malwares polymorphes générés par intelligence artificielle.</p>
+                    <p><a href="https://www.businesswire.com/news/home/20251202859529/fr" target="_blank" rel="noopener">Lire l'article</a></p>
+                </article>
+
+                <article class="veille-card">
+                    <h3>3. Cybersécurité : les 10 plus grandes menaces qui planent sur 2026</h3>
+                    <div class="meta">6 décembre 2025 — Source : 01net</div>
+                    <p class="summary">L'intelligence artificielle criminelle intègre le top 10 des menaces 2026 avec le phishing ultra-personnalisé, les ransomwares intelligents adaptatifs et l'exploitation automatisée de failles zero-day.</p>
+                    <p><a href="https://www.01net.com/actualites/cybersecurite-menaces-planent-2026.html" target="_blank" rel="noopener">Lire l'article</a></p>
+                </article>
+
+                <article class="veille-card">
+                    <h3>4. Cyberattaques animées par l'IA : le premier ransomware intelligent découvert</h3>
+                    <div class="meta">Fin 2025 — Source : 01net</div>
+                    <p class="summary">Découverte du premier ransomware "autonome et intelligent" utilisant l'intelligence artificielle pour s'adapter en temps réel aux défenses, modifier ses signatures et optimiser sa propagation.</p>
+                    <p><a href="https://www.01net.com/actualites/cyberattaques-animees-ia-premier-ransomware-autonome-intelligent-decouvert.html" target="_blank" rel="noopener">Lire l'article</a></p>
+                </article>
+
+                <h3 style="color: var(--accent); margin: 30px 0 20px 0; font-size: 1.5rem;">IA en tant que défense</h3>
+
+                <article class="veille-card">
+                    <h3>1. AI-Powered Threat Detection: Revolutionizing Cybersecurity</h3>
+                    <div class="meta">15 novembre 2025 — Source : ZDNet</div>
+                    <p class="summary">Comment l'intelligence artificielle améliore la détection des menaces en analysant les comportements anormaux et en prédisant les attaques potentielles.</p>
+                    <p><a href="https://www.zdnet.com/article/ai-powered-threat-detection-revolutionizing-cybersecurity/" target="_blank" rel="noopener">Lire l'article</a></p>
+                </article>
+
+                <article class="veille-card">
+                    <h3>2. ANSSI Guidelines on AI for Cybersecurity Defense</h3>
+                    <div class="meta">20 novembre 2025 — Source : ANSSI</div>
+                    <p class="summary">Recommandations de l'ANSSI sur l'utilisation de l'IA pour renforcer la cybersécurité, incluant la détection automatisée et la réponse aux incidents.</p>
+                    <p><a href="https://www.ssi.gouv.fr/guide/ai-cybersecurity-defense/" target="_blank" rel="noopener">Lire l'article</a></p>
+                </article>
+
+                <article class="veille-card">
+                    <h3>3. Using AI to Predict and Prevent Cyber Attacks</h3>
+                    <div class="meta">25 novembre 2025 — Source : The Hackers News</div>
+                    <p class="summary">L'IA comme outil de prévention, analysant les tendances et bloquant les attaques avant qu'elles n'atteignent les systèmes.</p>
+                    <p><a href="https://thehackernews.com/2025/11/using-ai-to-predict-cyber-attacks.html" target="_blank" rel="noopener">Lire l'article</a></p>
+                </article>
+
+                <article class="veille-card">
+                    <h3>4. Machine Learning in Intrusion Detection Systems</h3>
+                    <div class="meta">30 novembre 2025 — Source : Security</div>
+                    <p class="summary">Intégration du machine learning dans les systèmes de détection d'intrusion pour une identification plus précise des menaces.</p>
+                    <p><a href="https://www.securitymagazine.com/articles/machine-learning-intrusion-detection" target="_blank" rel="noopener">Lire l'article</a></p>
+                </article>
+
+                <h3 style="color: var(--accent); margin: 30px 0 20px 0; font-size: 1.5rem;">Exemples d'attaques</h3>
+
+                <article class="veille-card">
+                    <h3>1. Le vrai ChatGPT a été détourné par des hackers</h3>
+                    <div class="meta">9 décembre 2025 — Source : Numerama</div>
+                    <p class="summary">Kaspersky révèle une campagne où des hackers détournent Google Ads pour promouvoir un faux ChatGPT légitime qui injecte des infostealers volant mots de passe, cookies et données bancaires.</p>
+                    <p><a href="https://www.numerama.com/cyberguerre/2139275-le-vrai-chatgpt-a-ete-detourne-par-des-hackers-on-vous-explique-lune-des-campagnes-cybercriminelles-les-plus-fourbes-de-lannee.html" target="_blank" rel="noopener">Lire l'article</a></p>
+                </article>
+
+                <article class="veille-card">
+                    <h3>2. Alerte sur Mac : un virus codé par l'IA mine des cryptos à votre insu</h3>
+                    <div class="meta">13 janvier 2026 — Source : 01net</div>
+                    <p class="summary">SimpleStealth, un malware pour Mac dont une partie du code a été générée par des IA génératives, se faisant passer pour l'IA Grok d'Elon Musk et minant des cryptomonnaies à l'insu des victimes.</p>
+                    <p><a href="https://www.01net.com/actualites/alerte-mac-virus-code-ia-mine-cryptos-insu.html" target="_blank" rel="noopener">Lire l'article</a></p>
+                </article>
+
+                <article class="veille-card">
+                    <h3>3. AI-Generated Phishing Campaigns Targeting Enterprises</h3>
+                    <div class="meta">10 décembre 2025 — Source : ZDNet</div>
+                    <p class="summary">Campagnes de phishing générées par IA qui ciblent les entreprises avec des emails personnalisés et convaincants, augmentant le taux de succès des attaques.</p>
+                    <p><a href="https://www.zdnet.com/article/ai-generated-phishing-enterprises/" target="_blank" rel="noopener">Lire l'article</a></p>
+                </article>
+
+                <article class="veille-card">
+                    <h3>4. Ransomware Using AI to Evade Detection</h3>
+                    <div class="meta">15 décembre 2025 — Source : The Hackers News</div>
+                    <p class="summary">Un ransomware qui utilise l'IA pour modifier son comportement et éviter les systèmes de détection traditionnels.</p>
+                    <p><a href="https://thehackernews.com/2025/12/ransomware-ai-evade-detection.html" target="_blank" rel="noopener">Lire l'article</a></p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: rgba(10, 14, 39, 0.5);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact</h2>
+            </div>
+            <div class="contact-preview text-center">
+                <p style="color: var(--secondary); font-size: 1.2rem;">Vous souhaitez me contacter pour une alternance ou discuter d'une opportunité ?</p>
+                <a href="https://www.linkedin.com/in/yazid-brahmi-4281b333b/" class="btn" target="_blank" style="margin-top: 20px;">
+                    <i class="fab fa-linkedin"></i> Mon Profil LinkedIn
+                </a>
+                <a href="mailto:yazidbrahmi.pro@gmail.com" class="btn" style="margin-top: 20px;">
+                    <i class="fas fa-envelope"></i> Envoyez-moi un Email
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Yazid Brahmi. Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+</html>
